@@ -22,6 +22,12 @@ Integration with NVIDIA's AI model ecosystem:
 - Performance optimization examples
 - Multiple example implementations (intro, marketing strategy)
 
+### 4. ampersend x402 Payments
+Autonomous agent payments using ampersend and the x402 protocol:
+- Agents pay for API calls with USDC on Base
+- Transparent payment handling via x402 HTTP standard
+- Spending limits and guardrails via ampersend dashboard
+
 ## Integration Patterns
 
 These examples demonstrate:
@@ -29,6 +35,7 @@ These examples demonstrate:
 - **Framework Interoperability**: Combining CrewAI with other AI frameworks
 - **Enterprise Deployments**: Cloud-specific configurations
 - **Custom Model Endpoints**: Working with specialized model services
+- **Agent Payments**: Autonomous payments via x402 and stablecoins
 
 ## Getting Started
 

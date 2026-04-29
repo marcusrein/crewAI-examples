@@ -1,0 +1,11 @@
+[project]
+name = "ampersend-x402-payments"
+version = "0.1.0"
+description = "CrewAI agents making autonomous payments via ampersend and x402"
+requires-python = ">=3.13"
+dependencies = [
+    "a2a-sdk==0.3.7",
+    "ampersend-sdk==0.0.19",
+    "crewai>=1.6.1",
+    "protobuf>=5.31",
+]
